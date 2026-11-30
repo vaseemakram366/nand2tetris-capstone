@@ -15,7 +15,7 @@
 (PRESSED)
     @color          // key: color = -1 (black)
     M=-1
-(DRAW)
+(DRAW)  
     @18048          // address of first word of row 52
     D=A
     @addr
